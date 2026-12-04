@@ -1,0 +1,11 @@
+The revised manuscript has addressed several previous reviewer comments. However, the following corrections and clarifications are required:
+
+Authorship Change: The revised manuscript includes an additional author, Sireesha, who was not listed in the original submission. Please provide justification and the required authorship-change approval.
+
+Article Type: The revised manuscript is labelled as a Review Article, although it reports original methodology and experimental findings. Please correct the article classification.
+
+Results Inconsistency: The confusion matrix in Table 3 gives 99.1% accuracy, whereas Table 2 and the abstract report 99.2%. Please verify and correct the reported results.
+
+Experimental Validation: The comparative performance analysis has been expanded, but important validation remains limited. Please provide stronger experimental evidence or appropriately qualify the performance and deployment claims.
+
+Author Response: Please submit a point-by-point response letter explaining how each reviewer comment has been addressed, with the relevant section or page numbers.
